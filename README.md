@@ -12,3 +12,5 @@ It works with Roku devices and TVs with built-in Roku TV. It is not currently co
 If the buttons do not respond, go to Settings → System → Advanced system settings → Control by mobile apps → Network access on your TV and select either "Default" or "Permissive."
 
 By Bxyan
+
+Developed with the help of Claude (Anthropic).
