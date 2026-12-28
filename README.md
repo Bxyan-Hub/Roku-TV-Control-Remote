@@ -22,3 +22,5 @@ If the buttons do not respond, go to your TV settings: Settings → System → A
 By Bxyan
 
 Developed with the help of Claude (Anthropic).
+
+Developed with the help of DeepSeek and OpenCode.
