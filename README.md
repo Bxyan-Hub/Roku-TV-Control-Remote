@@ -1,26 +1,42 @@
-📺 Roku TV – By Bxyan
 
-Desktop remote control for Roku. Control your TV from your PC over your local network.
+📺 Roku TV — By Bxyan
+Ultimate Aurora Edition
 
-▶️ How to use
+Control your Roku TV from your PC—in style.
 
-Double-click `Roku TV -By Bxyan.exe`. This is the application, and it comes with everything included—no installation required.
+Home Screen
 
-🌐 Languages
+✨ Features
+🎮 Full remote control: navigation, playback, volume, and power
+🌌 On-screen volume indicator with a "galaxy" aesthetic
+⌨️ Type on your TV using your PC keyboard
+📺 "Live" section showing the currently open app and playback status
+🧩 Launch apps directly from your PC
+🎨 Four themes, custom color options, and light/dark modes
+📸 Screenshots
+Remote Control	Live
+Remote Control	Live
+Apps	Themes
+Apps	Themes
 
-Change the language using the globe icon 🌐 (in the top-right corner) or by going to Settings → Change language.
+Light Mode
 
-English · Español · Português · Français · Deutsch · Italiano · Русский · Українська · 中文（简体） · 日本語 · 한국어 · Türkçe · Polski · Nederlands · Bahasa Indonesia · Tiếng Việt
+Reference screenshots taken using a demo TV; font appearance may vary on Windows.
 
-Found a translation error? Fix it in `languages.py` and submit a pull request—each line follows the format `key|text`.
+📥 Installation
+Download `Roku-Tv-Bxyan.exe` from the Releases section.
+Ensure your PC and Roku device are connected to the same network.
+On your Roku, go to Settings → System → Advanced system settings → Control by mobile apps → Enabled.
+Open the app and search for your TV, or add it manually via its IP address.
+📋 Requirements
+64-bit Windows
+Roku TV or Roku device on the local network
+Roku OS 15.3 or higher (required for the volume indicator)
+ℹ️ Notes
+The app does not display the video feed from the TV screen.
+Volume, channel, and power control functionality may vary depending on the specific model.
+The executable is unsigned, so Windows may display a security warning.
 
-Important
-Ensure your PC and TV are on the same WiFi network.
-Works with Roku devices and TVs with built-in Roku TV. Other brands are not currently supported.
-If the buttons do not respond, go to your TV settings: Settings → System → Advanced system settings → Mobile app control → Network access → select "Default" or "Permissive."
+Created by Bxyan · An unofficial project; not affiliated with Roku, Inc.
 
-By Bxyan
-
-Developed with the help of Claude (Anthropic).
-
-Developed with the help of DeepSeek and OpenCode.
+Developed with the assistance of Claude by Anthropic
