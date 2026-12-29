@@ -5,7 +5,7 @@
 
 **Controla tu Roku TV desde tu PC con estilo.**
 
-<img src="inicio.png" alt="Pantalla de inicio" width="800">
+<img src="capturas/inicio.png" alt="Pantalla de inicio" width="800">
 
 </div>
 
@@ -20,14 +20,14 @@
 ## 📸 Capturas
 | Control remoto | En vivo |
 |---|---|
-| ![Control remoto](control.png) | ![En vivo](en-vivo.png) |
+| ![Control remoto](capturas/control.png) | ![En vivo](capturas/en-vivo.png) |
 
 | Apps | Temas |
 |---|---|
-| ![Apps](apps.png) | ![Temas](temas.png) |
+| ![Apps](capturas/apps.png) | ![Temas](capturas/temas.png) |
 
 <div align="center">
-<img src="modo-blanco.png" alt="Modo blanco" width="600">
+<img src="capturas/modo-blanco.png" alt="Modo blanco" width="600">
 </div>
 
 *Capturas de referencia con una TV de demostración; en Windows la letra puede verse distinta.*
