@@ -1,42 +1,56 @@
+<div align="center">
 
-📺 Roku TV — By Bxyan
-Ultimate Aurora Edition
+# 📺 Roku TV — By Bxyan
+### Ultimate Aurora Edition
 
-Control your Roku TV from your PC—in style.
+**Controla tu Roku TV desde tu PC con estilo.**
 
-Home Screen
+<img src="capturas/inicio.png" alt="Pantalla de inicio" width="800">
 
-✨ Features
-🎮 Full remote control: navigation, playback, volume, and power
-🌌 On-screen volume indicator with a "galaxy" aesthetic
-⌨️ Type on your TV using your PC keyboard
-📺 "Live" section showing the currently open app and playback status
-🧩 Launch apps directly from your PC
-🎨 Four themes, custom color options, and light/dark modes
-📸 Screenshots
-Remote Control	Live
-Remote Control	Live
-Apps	Themes
-Apps	Themes
+</div>
 
-Light Mode
+## ✨ Características
+- 🎮 Control remoto completo: navegación, reproducción, volumen y encendido
+- 🌌 Nivel de volumen en pantalla, con estilo galaxia
+- ⌨️ Escribe en tu TV desde el teclado de la PC
+- 📺 Sección "En vivo" con la app abierta y el estado de reproducción
+- 🧩 Lanza tus apps desde la PC
+- 🎨 Cuatro temas, colores libres, modo oscuro y blanco
 
-Reference screenshots taken using a demo TV; font appearance may vary on Windows.
+## 📸 Capturas
+| Control remoto | En vivo |
+|---|---|
+| ![Control remoto](capturas/control.png) | ![En vivo](capturas/en-vivo.png) |
 
-📥 Installation
-Download `Roku-Tv-Bxyan.exe` from the Releases section.
-Ensure your PC and Roku device are connected to the same network.
-On your Roku, go to Settings → System → Advanced system settings → Control by mobile apps → Enabled.
-Open the app and search for your TV, or add it manually via its IP address.
-📋 Requirements
-64-bit Windows
-Roku TV or Roku device on the local network
-Roku OS 15.3 or higher (required for the volume indicator)
-ℹ️ Notes
-The app does not display the video feed from the TV screen.
-Volume, channel, and power control functionality may vary depending on the specific model.
-The executable is unsigned, so Windows may display a security warning.
+| Apps | Temas |
+|---|---|
+| ![Apps](capturas/apps.png) | ![Temas](capturas/temas.png) |
 
-Created by Bxyan · An unofficial project; not affiliated with Roku, Inc.
+<div align="center">
+<img src="capturas/modo-blanco.png" alt="Modo blanco" width="600">
+</div>
 
-Developed with the assistance of Claude by Anthropic
+*Capturas de referencia con una TV de demostración; en Windows la letra puede verse distinta.*
+
+## 📥 Instalación
+1. Descarga `Roku-Tv-Bxyan.exe` desde la sección **Releases**.
+2. Conecta la PC y el Roku a la misma red.
+3. En el Roku, activa **Configuración → Sistema → Configuración avanzada → Control por apps móviles → Habilitado**.
+4. Abre la app y busca tu TV o agrégala por IP.
+
+## 📋 Requisitos
+- Windows de 64 bits
+- Roku TV o dispositivo Roku en la red local
+- Roku OS 15.3 o superior para ver el volumen
+
+## ℹ️ Notas
+- La app no muestra el video de la pantalla de la TV.
+- Volumen, canales y encendido dependen del modelo.
+- El ejecutable no está firmado, así que Windows podría mostrar una advertencia.
+
+---
+<div align="center">
+
+Hecho por **Bxyan** · Proyecto no oficial, sin afiliación con Roku, Inc.
+
+</div>
