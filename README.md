@@ -1,59 +1,66 @@
 <div align="center">
 
 # 📺 Roku TV — By Bxyan
-### Ultimate Aurora Edition
+### ✨ Ultimate Aurora Edition ✨
 
-**Controla tu Roku TV desde tu PC con estilo.**
+**Your whole Roku TV, right on your PC. Lost the remote? No problem.**
 
-<img src="inicio.png" alt="Pantalla de inicio" width="800">
+[**⬇️ Download the latest version**](https://github.com/Bxyan-Hub/Roku-TV-Control-Remote/releases/latest)
+
+Free · No installation · Just double-click
+
+<img src="inicio.png" alt="Roku TV splash screen" width="800">
 
 </div>
 
-## ✨ Características
-- 🎮 Control remoto completo: navegación, reproducción, volumen y encendido
-- 🌌 Nivel de volumen en pantalla, con estilo galaxia
-- ⌨️ Escribe en tu TV desde el teclado de la PC
-- 📺 Sección "En vivo" con la app abierta y el estado de reproducción
-- 🧩 Lanza tus apps desde la PC
-- 🎨 Cuatro temas, colores libres, modo oscuro y blanco
+## 🔥 Why you'll love it
+- 🎮 **Full remote control:** navigation, playback, volume, power, HDMI and more
+- ⌨️ **Type with your keyboard:** no more hunting for letters with the arrows
+- 🌌 **Live volume level** in a galaxy-style badge
+- 📺 **Live panel:** see which app is open and its playback status
+- 🧩 **One-click app launching**, with favorites
+- 🎨 **Make it yours:** Purple, Gold Premium, Ruby Red and Claude Orange themes, custom colors, dark and light mode
+- 🌍 **16 languages** (some of the newest texts appear in English)
 
-## 📸 Capturas
-| Control remoto | En vivo |
+## 📸 Screenshots
+| Remote | Live |
 |---|---|
-| ![Control remoto](control.png) | ![En vivo](en-vivo.png) |
+| ![Remote control](control.png) | ![Live panel](en-vivo.png) |
 
-| Apps | Temas |
+| Apps | Themes |
 |---|---|
-| ![Apps](apps.png) | ![Temas](temas.png) |
+| ![Apps](apps.png) | ![Themes](temas.png) |
 
 <div align="center">
-<img src="modo-blanco.png" alt="Modo blanco" width="600">
+<img src="modo-blanco.png" alt="Light mode" width="600">
 </div>
 
-*Capturas de referencia con una TV de demostración; en Windows la letra puede verse distinta.*
+*Screenshots use a demo TV. Fonts may look different on Windows.*
 
-## 📥 Instalación
-1. Descarga `Roku-Tv-Bxyan.exe` desde la sección **Releases**.
-2. Conecta la PC y el Roku a la misma red.
-3. En el Roku, activa **Configuración → Sistema → Configuración avanzada → Control por apps móviles → Habilitado**.
-4. Abre la app y busca tu TV o agrégala por IP.
+## 🚀 Get started in under a minute
+1. Download `Roku-Tv-Bxyan.exe` from [Releases](https://github.com/Bxyan-Hub/Roku-TV-Control-Remote/releases/latest).
+2. Connect your PC and your Roku to the same network.
+3. On your Roku, go to **Settings → System → Advanced system settings → Control by mobile apps** and select **Enabled**.
+4. Open the app, search for your TV (or add its IP) and enjoy.
 
-## 📋 Requisitos
-- Windows de 64 bits
-- Roku TV o dispositivo Roku en la red local
-- Roku OS 15.3 o superior para ver el volumen
+## 📋 Requirements
+- 64-bit Windows
+- A Roku TV or Roku device on your local network
+- Roku OS 15.3 or later to see the volume level
 
-## ℹ️ Notas
-- La app no muestra el video de la pantalla de la TV.
-- Volumen, canales y encendido dependen del modelo.
-- El ejecutable no está firmado, así que Windows podría mostrar una advertencia.
+## ℹ️ Good to know
+- The app does not stream the video from your TV screen.
+- Volume, channel and power features depend on your model.
+- The app is not digitally signed, so Windows SmartScreen may show a warning.
+
+## ⭐ Enjoying it?
+Give the repo a **star**, share it with a friend who keeps losing the remote, and report bugs in [Issues](https://github.com/Bxyan-Hub/Roku-TV-Control-Remote/issues).
 
 ---
 <div align="center">
 
-Hecho por **Bxyan** · Proyecto no oficial, sin afiliación con Roku, Inc.
+Made by **Bxyan** · With the help of Claude by Anthropic
 
-
-With the help of Claude by Anthropic.
+*Unofficial project, not affiliated with Roku, Inc.*
 
 </div>
