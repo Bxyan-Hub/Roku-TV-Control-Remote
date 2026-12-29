@@ -53,4 +53,7 @@
 
 Hecho por **Bxyan** · Proyecto no oficial, sin afiliación con Roku, Inc.
 
+
+With the help of Claude by Anthropic.
+
 </div>
